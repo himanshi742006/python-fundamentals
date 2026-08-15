@@ -1,6 +1,6 @@
-# Python Fundamentals — 15 Practice Problems
+# CodeStorm: Python Fundamentals Showcase
 
-A curated collection of Python exercises demonstrating core programming fundamentals through practical, real-world-style scenarios.
+A curated collection of 15 Python exercises demonstrating core programming fundamentals through practical, real-world-style scenarios.
 
 ## Topics Covered
 - Data types, operators, and built-in functions
@@ -11,7 +11,7 @@ A curated collection of Python exercises demonstrating core programming fundamen
 - Object-Oriented Programming (classes, encapsulation, exception handling)
 
 ## How to Run
-Open `Python_Fundamentals_15_Practice_Problems.ipynb` in Jupyter, Google Colab, or VS Code. Every cell is self-contained and runs end-to-end without manual input — outputs are already included in the notebook.
+Open `CodeStorm_Python_Fundamentals_Showcase.ipynb` in Jupyter, Google Colab, or VS Code. Every cell is self-contained and runs end-to-end without manual input — outputs are already included in the notebook.
 
 ## Author
 Himanshi
